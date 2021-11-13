@@ -1,0 +1,1 @@
+4 min pres, 1 QA
